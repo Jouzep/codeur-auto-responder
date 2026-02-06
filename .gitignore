@@ -1,0 +1,9 @@
+.env
+profile.py
+*.db
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+auto_responder.log

@@ -1,0 +1,13 @@
+Bonjour,
+
+Votre projet m'intéresse. Je suis {name}, {title}.
+
+{ai_paragraph}
+
+Projets livrés en production :
+- Project 1 — Description : https://example.com/project-1
+- Project 2 — Description : https://example.com/project-2
+
+Disponible immédiatement. Je propose un accompagnement complet de la conception à la production, avec un suivi technique poussé.
+
+{name}

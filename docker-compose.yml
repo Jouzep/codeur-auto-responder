@@ -1,0 +1,12 @@
+services:
+  auto-responder:
+    build: .
+    container_name: codeur-auto-responder
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    environment:
+      - DB_PATH=/app/data/codeur_projects.db
+      - LOG_PATH=/app/data/auto_responder.log
